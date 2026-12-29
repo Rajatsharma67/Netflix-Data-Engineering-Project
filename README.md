@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" alt="Netflix-inspired data engineering project logo" width="120" />
+  <img src="logo.png" alt="Netflix-inspired data engineering project logo" width="120" />
 </p>
 
 <h1 align="center">Netflix Data Engineering Project</h1>
